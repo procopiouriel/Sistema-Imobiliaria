@@ -300,16 +300,16 @@ class Pessoa:
                         cliente.dataCadastro = input("Novo data cadastro: ")
 
                         print(f"\nAgencia atual: {cliente.agencia}")
-                        cliente.endereco = input("Nova agencia: ")
+                        cliente.agencia = input("Nova agencia: ")
 
                         print(f"\nConta atual: {cliente.conta}")
-                        cliente.cep = input("Novo conta: ")
+                        cliente.conta = input("Novo conta: ")
 
                         print(f"\nRenda atual: {cliente.renda}")
-                        cliente.cidade = input("Novo renda: ")
+                        cliente.renda = input("Novo renda: ")
 
                         print(f"\nPix atual: {cliente.pix}")
-                        cliente.estado = input("Novo pix: ")
+                        cliente.pix = input("Novo pix: ")
 
                         
 
@@ -417,7 +417,7 @@ class Pessoa:
             if (clienteSelecionado == ""):
                  print("Cliente não encontrado!")
 
-            if (tipoPessoa == "2"): #REMOVER PROPRIETARIO
+        if (tipoPessoa == "2"): #REMOVER PROPRIETARIO
                
                 clienteSelecionado = ""
                 clienteEncontrado = False
